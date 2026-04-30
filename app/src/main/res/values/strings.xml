@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">Lost and Found App</string>
+    <string name="main_screen_subtitle">Create a post for a lost or found item, then browse saved adverts stored in SQLite.</string>
+    <string name="create_new_advert">Create a New Advert</string>
+    <string name="show_all_items">Show All Lost and Found Items</string>
+    <string name="post_type_label">Post Type</string>
+    <string name="lost">Lost</string>
+    <string name="found">Found</string>
+    <string name="item_name_hint">Item name</string>
+    <string name="phone_number_hint">Phone number</string>
+    <string name="description_hint">Description</string>
+    <string name="category_label">Category</string>
+    <string name="location_hint">Location</string>
+    <string name="select_image">Select Image</string>
+    <string name="image_preview">Selected image preview</string>
+    <string name="save_advert">Save Advert</string>
+    <string name="validation_message">Please fill in all fields and select an image.</string>
+    <string name="save_success_message">Advert saved successfully.</string>
+    <string name="save_error_message">Unable to save advert.</string>
+    <string name="all_categories">All</string>
+    <string name="item_list_title">Lost and Found Items</string>
+    <string name="filter_label">Filter by category</string>
+    <string name="apply_filter">Apply Filter</string>
+    <string name="no_items_message">No items found for the selected category.</string>
+    <string name="item_detail_title">Item Details</string>
+    <string name="remove_item">Remove</string>
+    <string name="remove_success_message">Item removed successfully.</string>
+    <string name="remove_error_message">Unable to remove item.</string>
+    <string name="item_not_found_message">Item not found.</string>
+    <string name="detail_value_format">%1$s</string>
+    <string name="detail_image">Uploaded item image</string>
+    <string name="item_preview">Item preview image</string>
+
+    <string-array name="item_categories">
+        <item>Electronics</item>
+        <item>Pets</item>
+        <item>Wallets</item>
+        <item>Keys</item>
+        <item>Documents</item>
+        <item>Other</item>
+    </string-array>
+</resources>
