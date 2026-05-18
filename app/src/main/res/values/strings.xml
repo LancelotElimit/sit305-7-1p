@@ -1,8 +1,10 @@
 <resources>
+    <string name="google_maps_api_key">AIzaSyBR5BtN7Dak_xgRF4ODyx62hO8UeGNu9vc</string>
     <string name="app_name">Lost and Found App</string>
     <string name="main_screen_subtitle">Create a post for a lost or found item, then browse saved adverts stored in SQLite.</string>
     <string name="create_new_advert">Create a New Advert</string>
     <string name="show_all_items">Show All Lost and Found Items</string>
+    <string name="show_on_map">SHOW ON MAP</string>
     <string name="post_type_label">Post Type</string>
     <string name="lost">Lost</string>
     <string name="found">Found</string>
@@ -11,12 +13,16 @@
     <string name="description_hint">Description</string>
     <string name="category_label">Category</string>
     <string name="location_hint">Location</string>
+    <string name="get_current_location">GET CURRENT LOCATION</string>
     <string name="select_image">Select Image</string>
     <string name="image_preview">Selected image preview</string>
     <string name="save_advert">Save Advert</string>
-    <string name="validation_message">Please fill in all fields and select an image.</string>
+    <string name="validation_message">Please fill in all fields, choose a valid location, and select an image.</string>
     <string name="save_success_message">Advert saved successfully.</string>
     <string name="save_error_message">Unable to save advert.</string>
+    <string name="location_permission_denied">Location permission was denied.</string>
+    <string name="location_unavailable_message">Current location is unavailable right now.</string>
+    <string name="coordinate_location_format">Lat: %1$.5f, Lng: %2$.5f</string>
     <string name="all_categories">All</string>
     <string name="item_list_title">Lost and Found Items</string>
     <string name="filter_label">Filter by category</string>
@@ -30,6 +36,14 @@
     <string name="detail_value_format">%1$s</string>
     <string name="detail_image">Uploaded item image</string>
     <string name="item_preview">Item preview image</string>
+    <string name="map_screen_title">Lost and Found Map</string>
+    <string name="radius_hint">Enter radius in km (example: 5)</string>
+    <string name="search_nearby_items">Search / Filter</string>
+    <string name="location_unavailable_map_message">Could not get current location. Showing all saved map markers.</string>
+    <string name="no_items_in_radius_message">No adverts found within the selected radius.</string>
+    <string name="invalid_radius_message">Invalid radius entered. Using 5 km.</string>
+    <string name="no_map_items_message">No saved adverts with valid map coordinates were found.</string>
+    <string name="you_are_here">Your current location</string>
 
     <string-array name="item_categories">
         <item>Electronics</item>

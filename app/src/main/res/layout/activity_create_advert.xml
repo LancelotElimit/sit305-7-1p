@@ -85,8 +85,18 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="12dp"
+            android:clickable="true"
+            android:cursorVisible="false"
+            android:focusable="false"
             android:hint="@string/location_hint"
-            android:inputType="textCapWords" />
+            android:inputType="none" />
+
+        <Button
+            android:id="@+id/buttonGetCurrentLocation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:text="@string/get_current_location" />
 
         <Button
             android:id="@+id/buttonSelectImage"

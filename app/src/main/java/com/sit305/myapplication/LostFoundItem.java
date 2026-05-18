@@ -11,9 +11,12 @@ public class LostFoundItem {
     private final String dateTime;
     private final String location;
     private final String imageUri;
+    private final Double latitude;
+    private final Double longitude;
 
     public LostFoundItem(int id, String type, String name, String phone, String description,
-                         String category, String dateTime, String location, String imageUri) {
+                         String category, String dateTime, String location, String imageUri,
+                         Double latitude, Double longitude) {
         this.id = id;
         this.type = type;
         this.name = name;
@@ -23,6 +26,8 @@ public class LostFoundItem {
         this.dateTime = dateTime;
         this.location = location;
         this.imageUri = imageUri;
+        this.latitude = latitude;
+        this.longitude = longitude;
     }
 
     public int getId() {
@@ -59,5 +64,13 @@ public class LostFoundItem {
 
     public String getImageUri() {
         return imageUri;
+    }
+
+    public Double getLatitude() {
+        return latitude;
+    }
+
+    public Double getLongitude() {
+        return longitude;
     }
 }

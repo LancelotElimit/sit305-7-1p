@@ -16,11 +16,15 @@ public class MainActivity extends AppCompatActivity {
 
         Button createAdvertButton = findViewById(R.id.buttonCreateAdvert);
         Button showItemsButton = findViewById(R.id.buttonShowItems);
+        Button showMapButton = findViewById(R.id.buttonShowMap);
 
         createAdvertButton.setOnClickListener(v ->
                 startActivity(new Intent(MainActivity.this, CreateAdvertActivity.class)));
 
         showItemsButton.setOnClickListener(v ->
                 startActivity(new Intent(MainActivity.this, ItemListActivity.class)));
+
+        showMapButton.setOnClickListener(v ->
+                startActivity(new Intent(MainActivity.this, MapActivity.class)));
     }
 }

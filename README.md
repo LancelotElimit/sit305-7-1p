@@ -108,3 +108,32 @@ Database methods included:
 - `CreateAdvertActivity.java` shows validation, image picking, and automatic timestamp creation.
 - `ItemListActivity.java` shows how items are loaded from SQLite and filtered by category.
 - `ItemDetailActivity.java` shows how one item is displayed and deleted.
+
+## Task 9.1P Update - Lost and Found Map Mobile App
+
+### New Features Added
+- Google Places Autocomplete opens when the location field is tapped
+- `GET CURRENT LOCATION` fills the location using `FusedLocationProviderClient`
+- Each advert now stores `latitude` and `longitude` in SQLite
+- The home page now includes a `SHOW ON MAP` button
+- A new Google Maps screen displays saved adverts as markers
+- Radius-based search shows only adverts near the user's current location
+
+### Files Updated for Task 9.1P
+- `app/src/main/AndroidManifest.xml`
+- `app/build.gradle.kts`
+- `app/src/main/java/com/sit305/myapplication/DatabaseHelper.java`
+- `app/src/main/java/com/sit305/myapplication/CreateAdvertActivity.java`
+- `app/src/main/java/com/sit305/myapplication/MainActivity.java`
+- `app/src/main/java/com/sit305/myapplication/LostFoundItem.java`
+- `app/src/main/java/com/sit305/myapplication/MapActivity.java`
+- `app/src/main/res/layout/activity_create_advert.xml`
+- `app/src/main/res/layout/activity_main.xml`
+- `app/src/main/res/layout/activity_map.xml`
+- `app/src/main/res/values/strings.xml`
+
+### Google Maps API Key Setup
+Replace `YOUR_GOOGLE_MAPS_API_KEY_HERE` in both places below with your own Google Maps Platform API key:
+
+- `app/src/main/AndroidManifest.xml`
+- `app/src/main/java/com/sit305/myapplication/CreateAdvertActivity.java`
